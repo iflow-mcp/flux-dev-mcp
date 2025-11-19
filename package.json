@@ -1,8 +1,7 @@
 {
-  "name": "flux-dev",
+  "name": "@iflow-mcp/flux-dev",
   "version": "0.1.0",
   "description": "A Model Context Protocol server",
-  "private": true,
   "type": "module",
   "bin": {
     "flux-dev": "./build/index.js"
